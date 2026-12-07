@@ -6,7 +6,7 @@ const About = () => {
       <div className="about-me">
         <h3 className="title">About Me</h3>
         <p className="para">
-          I am a B.Tech Computer Science &amp; Engineering (AI/ML) student at UPES, Dehradun (Expected 2028), focused on Full-Stack Development and Applied AI/ML. As a Full-Stack Development Intern at Aispire Pvt. Ltd., I built frontend interfaces for Vyrix Beta 2 and a FastAPI milestone generator used by 250+ students across 420+ projects. At Vallo, I built a Spring Boot driver backend with authentication, live WebSocket GPS updates, Redis caching, and payments. Alongside delivering 15+ freelance client websites—including Crystal Hostels, Good Vibes Residency, and Waffleda—I build applied AI systems such as ChargeGuard AI, TracheaAI (0.94 Dice score on LIDC-IDRI), and on-device LLM benchmarks.
+          I am a third-year B.Tech Computer Science &amp; Engineering (AI/ML) student at UPES, Dehradun (Expected 2028), building full-stack web products, mobile/backend systems, and applied AI/ML prototypes. Currently a Full-Stack Development Intern at Aispire Pvt. Ltd. working on Vyrix Beta 2—an AI-guided workspace used by 250+ students from UPES, NID, and NIFT across 420+ projects. Previously at Vallo, I built a Spring Boot driver backend with JWT, WebSocket GPS tracking, Redis caching, Razorpay payments, and FCM notifications alongside offline-first mapping. I have also delivered 15+ freelance client websites and built applied AI projects including ChargeGuard AI, TracheaAI (0.94 ± 0.03 Dice score, 92% stenosis-detection accuracy), and on-device LLM benchmarks.
         </p>
       </div>
     </div>

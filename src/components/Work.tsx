@@ -50,35 +50,35 @@ const Work = () => {
     {
       title: "ChargeGuard AI",
       category: "PayPal AI Hackathon 2026",
-      tools: "TypeScript, Fastify, PayPal Sandbox API, AI Triage",
+      tools: "TypeScript, PayPal Sandbox API, AI Case Triage & Human Approval",
       image: "/images/chargeguard.png",
       link: "https://chargeguard-03bm.onrender.com",
     },
     {
       title: "TracheaAI",
-      category: "Applied AI & 3D Viewer",
-      tools: "nnU-Net, TotalSegmentator, Three.js, 0.94 Dice (LIDC-IDRI)",
+      category: "Tracheal CT Segmentation",
+      tools: "3D nnU-Net, TotalSegmentator, FastAPI, Three.js (0.94 Dice, 92% Stenosis Acc.)",
       image: "/images/trachea.jpg",
       link: "https://trachea-ai.vercel.app",
     },
     {
       title: "Vallo Mobility",
-      category: "Driver Backend Engineering",
-      tools: "Spring Boot, WebSockets, Redis Caching, Payments",
+      category: "Driver Backend & Offline Maps",
+      tools: "Spring Boot, JWT, WebSockets, Redis, Razorpay, FCM, OpenStreetMap/FMTC",
       image: "/images/vallo.png",
       link: "https://vallo.in",
     },
     {
       title: "Crystal Hostels",
-      category: "Student Housing Platform",
-      tools: "React, React Router, Tailwind CSS, Admissions Flow",
+      category: "Client Web Project",
+      tools: "React, React Router, Tailwind CSS, Listings, Galleries & Enquiry Flow",
       image: "/images/crystal-hostels.jpg",
       link: "https://crystalhostles.in",
     },
     {
       title: "Good Vibes Residency",
-      category: "Student Housing Website",
-      tools: "React, Tailwind CSS, Framer Motion, Local Search",
+      category: "Client Web Project",
+      tools: "React, Tailwind CSS, Framer Motion, Local Search Visibility",
       image: "/images/goodvibes.jpg",
     },
     {
@@ -91,7 +91,7 @@ const Work = () => {
     {
       title: "On-Device LLM Benchmarking",
       category: "Offline AI Evaluation",
-      tools: "LM Studio, Apple M2 (8 GB), Latency & Quality",
+      tools: "LM Studio, Apple M2 (8 GB RAM), Quality & Latency Evaluation",
       image: "/images/llm-benchmark.jpg",
     },
   ];

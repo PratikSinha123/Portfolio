@@ -82,7 +82,7 @@ const SocialIcons = () => {
       </div>
       <a
         className="resume-button"
-        href="/Pratik_Sinha_Resume.jpg"
+        href="/Pratik_Sinha_Resume.pdf"
         target="_blank"
         rel="noopener noreferrer"
       >

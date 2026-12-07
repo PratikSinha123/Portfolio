@@ -88,25 +88,25 @@ const WhatIDo = () => {
 
             <div className="what-content-in">
               <h3>DEVELOP</h3>
-              <h4>Full-Stack Engineering</h4>
+              <h4>Frontend, Mobile &amp; Backend</h4>
               <p>
-                Building production web applications and backend systems—from responsive React, Vite, and Tailwind CSS interfaces to Spring Boot and FastAPI services with REST APIs, WebSockets, Redis caching, and payments.
+                Building customer-facing web and mobile apps connected to reliable backend services—from React, Vite, GSAP, Three.js, and Flutter interfaces to Spring Boot and FastAPI APIs with JWT, WebSockets, Redis, and Razorpay.
               </p>
               <h5>Skillset &amp; tools</h5>
               <div className="what-content-flex">
                 <div className="what-tags">React</div>
+                <div className="what-tags">TypeScript</div>
                 <div className="what-tags">Vite</div>
-                <div className="what-tags">JavaScript</div>
-                <div className="what-tags">HTML &amp; CSS</div>
                 <div className="what-tags">Tailwind CSS</div>
                 <div className="what-tags">Framer Motion</div>
-                <div className="what-tags">Java</div>
-                <div className="what-tags">Python</div>
+                <div className="what-tags">GSAP</div>
+                <div className="what-tags">Flutter &amp; Dart</div>
                 <div className="what-tags">Spring Boot</div>
                 <div className="what-tags">FastAPI</div>
-                <div className="what-tags">REST APIs</div>
                 <div className="what-tags">WebSockets</div>
                 <div className="what-tags">Redis</div>
+                <div className="what-tags">JWT &amp; Razorpay</div>
+                <div className="what-tags">FCM</div>
               </div>
               <div className="what-arrow"></div>
             </div>
@@ -131,19 +131,20 @@ const WhatIDo = () => {
             <div className="what-corner"></div>
             <div className="what-content-in">
               <h3>AI &amp; ML</h3>
-              <h4>Applied AI &amp; Research</h4>
+              <h4>Applied AI &amp; Prototyping</h4>
               <p>
-                Designing practical AI pipelines and developer tools—from tracheal CT segmentation with nnU-Net and TotalSegmentator (0.94 Dice) and Three.js 3D viewers to PayPal dispute triage prototypes and offline LLM benchmarking.
+                Building applied machine learning and LLM workflows—from tracheal CT segmentation (TotalSegmentator + 3D nnU-Net, 0.94 ± 0.03 Dice) and interactive Three.js viewers to NVIDIA NIM, Langflow, and offline LLM benchmarking.
               </p>
               <h5>Skillset &amp; tools</h5>
               <div className="what-content-flex">
+                <div className="what-tags">LLM Workflows</div>
+                <div className="what-tags">Langflow</div>
+                <div className="what-tags">NVIDIA NIM</div>
+                <div className="what-tags">LM Studio</div>
                 <div className="what-tags">nnU-Net</div>
                 <div className="what-tags">TotalSegmentator</div>
-                <div className="what-tags">Langflow</div>
-                <div className="what-tags">LM Studio</div>
                 <div className="what-tags">Three.js</div>
-                <div className="what-tags">TypeScript</div>
-                <div className="what-tags">Git</div>
+                <div className="what-tags">Git &amp; API Design</div>
               </div>
               <div className="what-arrow"></div>
             </div>

@@ -15,6 +15,18 @@ const Career = () => {
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
+                <h4>Full-Stack Development Intern</h4>
+                <h5>Aispire Pvt. Ltd.</h5>
+              </div>
+              <h3>AUG 2026–PRESENT</h3>
+            </div>
+            <p>
+              Built frontend interfaces for Vyrix Beta 2, an AI-guided workspace for student design projects, and a FastAPI LLM milestone generator. Contributed UI/UX prototypes, debugging, and documentation to a product used by 250+ students from UPES, NID, and NIFT across 420+ projects.
+            </p>
+          </div>
+          <div className="career-info-box">
+            <div className="career-info-in">
+              <div className="career-role">
                 <h4>Software Development Intern</h4>
                 <h5>
                   <a href="https://vallo.in" target="_blank" rel="noopener noreferrer">
@@ -22,34 +34,34 @@ const Career = () => {
                   </a>
                 </h5>
               </div>
-              <h3>2026–PRESENT</h3>
+              <h3>JUN–AUG 2026</h3>
             </div>
             <p>
-              Built a Spring Boot backend for a driver app featuring authentication, live GPS updates over WebSockets, Redis caching, and payments.
+              Built the driver app backend in Spring Boot with JWT auth, WebSocket GPS tracking, Redis caching, Razorpay payments, and FCM push notifications. Designed offline-first mapping with OpenStreetMap, Martin tile server, and FMTC caching, and extended the Flutter codebase.
             </p>
           </div>
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Full-Stack Development Intern</h4>
-                <h5>Aispire Pvt. Ltd.</h5>
+                <h4>Web Developer</h4>
+                <h5>SpaceStark</h5>
               </div>
-              <h3>AUG–NOV 2026</h3>
+              <h3>FEB–APR 2026</h3>
             </div>
             <p>
-              Designed and built frontend interfaces for Vyrix Beta 2 and integrated backend APIs for application workflows. Built a FastAPI milestone generator turning student design briefs into actionable tasks, used by 250+ students across 420+ projects.
+              Built responsive production websites for SpaceStark customers.
             </p>
           </div>
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
                 <h4>Freelance Web Developer</h4>
-                <h5>15+ Client Projects</h5>
+                <h5>Independent</h5>
               </div>
-              <h3>FREELANCE</h3>
+              <h3>15+ CLIENTS</h3>
             </div>
             <p>
-              Delivered production websites for 15+ clients across student housing, food, and retail—including Crystal Hostels, Good Vibes Residency, and Waffleda.
+              Delivered websites for 15+ clients across student housing, food, and retail (including Crystal Hostels, Good Vibes Residency, and Waffleda), plus client lead automation with Make.com and Google Ads management.
             </p>
           </div>
           <div className="career-info-box">
@@ -61,7 +73,7 @@ const Career = () => {
               <h3>EXP. 2028</h3>
             </div>
             <p>
-              Pursuing B.Tech in Computer Science &amp; Engineering (AI/ML) while building full-stack products and applied AI research, including a tracheal CT segmentation pipeline achieving a 0.94 Dice score on LIDC-IDRI (n=308).
+              Third-year B.Tech Computer Science &amp; Engineering (AI/ML) student combining full-stack engineering with applied AI research such as TracheaAI (0.94 ± 0.03 Dice score, 92% stenosis-detection accuracy).
             </p>
           </div>
         </div>
