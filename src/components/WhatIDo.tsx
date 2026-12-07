@@ -88,20 +88,25 @@ const WhatIDo = () => {
 
             <div className="what-content-in">
               <h3>DEVELOP</h3>
-              <h4>Description</h4>
+              <h4>Full-Stack Engineering</h4>
               <p>
-                Architecting robust, scalable, and highly performant applications, drawing from my experience as a Software Development Intern at Vallo Mobility and full-stack projects like Waffle Da. From robust backend APIs with Spring Boot to responsive mobile interfaces with React Native, I transform complex requirements into seamless digital experiences.
+                Building production web applications and backend systems—from responsive React, Vite, and Tailwind CSS interfaces to Spring Boot and FastAPI services with REST APIs, WebSockets, Redis caching, and payments.
               </p>
-              <h5>Skillset & tools</h5>
+              <h5>Skillset &amp; tools</h5>
               <div className="what-content-flex">
-                <div className="what-tags">HTML5</div>
-                <div className="what-tags">CSS3</div>
-                <div className="what-tags">JavaScript</div>
                 <div className="what-tags">React</div>
-                <div className="what-tags">Responsive Design</div>
-                <div className="what-tags">Git</div>
-                <div className="what-tags">GitHub</div>
-                <div className="what-tags">GitHub Pages</div>
+                <div className="what-tags">Vite</div>
+                <div className="what-tags">JavaScript</div>
+                <div className="what-tags">HTML &amp; CSS</div>
+                <div className="what-tags">Tailwind CSS</div>
+                <div className="what-tags">Framer Motion</div>
+                <div className="what-tags">Java</div>
+                <div className="what-tags">Python</div>
+                <div className="what-tags">Spring Boot</div>
+                <div className="what-tags">FastAPI</div>
+                <div className="what-tags">REST APIs</div>
+                <div className="what-tags">WebSockets</div>
+                <div className="what-tags">Redis</div>
               </div>
               <div className="what-arrow"></div>
             </div>
@@ -125,18 +130,20 @@ const WhatIDo = () => {
             </div>
             <div className="what-corner"></div>
             <div className="what-content-in">
-              <h3>UX & AI</h3>
-              <h4>Description</h4>
+              <h3>AI &amp; ML</h3>
+              <h4>Applied AI &amp; Research</h4>
               <p>
-                Bridging the gap between human-centric design and artificial intelligence. I actively develop AI models, such as trachea prediction systems for UPES research, and leverage advanced AI workflows to build intelligent applications.
+                Designing practical AI pipelines and developer tools—from tracheal CT segmentation with nnU-Net and TotalSegmentator (0.94 Dice) and Three.js 3D viewers to PayPal dispute triage prototypes and offline LLM benchmarking.
               </p>
-              <h5>Skillset & tools</h5>
+              <h5>Skillset &amp; tools</h5>
               <div className="what-content-flex">
-                <div className="what-tags">Prompt Engineering</div>
-                <div className="what-tags">AI Workflows</div>
-                <div className="what-tags">UI/UX Principles</div>
-                <div className="what-tags">Resume Optimization</div>
-                <div className="what-tags">Layout Structuring</div>
+                <div className="what-tags">nnU-Net</div>
+                <div className="what-tags">TotalSegmentator</div>
+                <div className="what-tags">Langflow</div>
+                <div className="what-tags">LM Studio</div>
+                <div className="what-tags">Three.js</div>
+                <div className="what-tags">TypeScript</div>
+                <div className="what-tags">Git</div>
               </div>
               <div className="what-arrow"></div>
             </div>

@@ -48,26 +48,52 @@ const Work = () => {
 }, []);
   const projects = [
     {
-      title: "Vallo Mobility",
-      category: "Software Development Intern",
-      tools: "Spring Boot, React Native, API Design",
-      image: "/images/vallo.png",
-      link: "https://vallo.in"
+      title: "ChargeGuard AI",
+      category: "PayPal AI Hackathon 2026",
+      tools: "TypeScript, Fastify, PayPal Sandbox API, AI Triage",
+      image: "/images/chargeguard.png",
+      link: "https://chargeguard-03bm.onrender.com",
     },
     {
-      title: "AI Trachea Prediction - UPES Research",
-      category: "AI Research & Development",
-      tools: "Python, Machine Learning, Computer Vision",
+      title: "TracheaAI",
+      category: "Applied AI & 3D Viewer",
+      tools: "nnU-Net, TotalSegmentator, Three.js, 0.94 Dice (LIDC-IDRI)",
       image: "/images/trachea.jpg",
-      link: "https://trachea-ai.vercel.app"
+      link: "https://trachea-ai.vercel.app",
     },
     {
-      title: "Waffle Da",
-      category: "Website",
-      tools: "React, HTML5, CSS3",
+      title: "Vallo Mobility",
+      category: "Driver Backend Engineering",
+      tools: "Spring Boot, WebSockets, Redis Caching, Payments",
+      image: "/images/vallo.png",
+      link: "https://vallo.in",
+    },
+    {
+      title: "Crystal Hostels",
+      category: "Student Housing Platform",
+      tools: "React, React Router, Tailwind CSS, Admissions Flow",
+      image: "/images/crystal-hostels.jpg",
+      link: "https://crystalhostles.in",
+    },
+    {
+      title: "Good Vibes Residency",
+      category: "Student Housing Website",
+      tools: "React, Tailwind CSS, Framer Motion, Local Search",
+      image: "/images/goodvibes.jpg",
+    },
+    {
+      title: "Waffleda",
+      category: "Client Café Website",
+      tools: "HTML5, CSS3, JavaScript",
       image: "/images/waffleda.jpg",
-      link: "https://waffleda.in"
-    }
+      link: "https://waffleda.in",
+    },
+    {
+      title: "On-Device LLM Benchmarking",
+      category: "Offline AI Evaluation",
+      tools: "LM Studio, Apple M2 (8 GB), Latency & Quality",
+      image: "/images/llm-benchmark.jpg",
+    },
   ];
 
   return (
@@ -91,7 +117,7 @@ const Work = () => {
                 <h4>Tools and features</h4>
                 <p>{project.tools}</p>
               </div>
-              <WorkImage image={project.image} alt="" link={project.link} />
+              <WorkImage image={project.image} alt={project.title} link={project.link} />
             </div>
           ))}
         </div>
