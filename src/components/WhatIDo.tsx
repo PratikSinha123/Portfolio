@@ -90,23 +90,19 @@ const WhatIDo = () => {
               <h3>DEVELOP</h3>
               <h4>Frontend, Mobile &amp; Backend</h4>
               <p>
-                Building customer-facing web and mobile apps connected to reliable backend services—from React, Vite, GSAP, Three.js, and Flutter interfaces to Spring Boot and FastAPI APIs with JWT, WebSockets, Redis, and Razorpay.
+                Building web &amp; mobile apps with React, Vite, GSAP, Three.js, and Flutter, backed by Spring Boot &amp; FastAPI services with JWT, WebSockets, Redis, and Razorpay.
               </p>
               <h5>Skillset &amp; tools</h5>
               <div className="what-content-flex">
                 <div className="what-tags">React</div>
                 <div className="what-tags">TypeScript</div>
-                <div className="what-tags">Vite</div>
                 <div className="what-tags">Tailwind CSS</div>
-                <div className="what-tags">Framer Motion</div>
                 <div className="what-tags">GSAP</div>
-                <div className="what-tags">Flutter &amp; Dart</div>
+                <div className="what-tags">Flutter</div>
                 <div className="what-tags">Spring Boot</div>
                 <div className="what-tags">FastAPI</div>
                 <div className="what-tags">WebSockets</div>
                 <div className="what-tags">Redis</div>
-                <div className="what-tags">JWT &amp; Razorpay</div>
-                <div className="what-tags">FCM</div>
               </div>
               <div className="what-arrow"></div>
             </div>
@@ -133,7 +129,7 @@ const WhatIDo = () => {
               <h3>AI &amp; ML</h3>
               <h4>Applied AI &amp; Prototyping</h4>
               <p>
-                Building applied machine learning and LLM workflows—from tracheal CT segmentation (TotalSegmentator + 3D nnU-Net, 0.94 ± 0.03 Dice) and interactive Three.js viewers to NVIDIA NIM, Langflow, and offline LLM benchmarking.
+                Building applied ML &amp; LLM workflows—from tracheal CT segmentation (TotalSegmentator + 3D nnU-Net, 0.94 Dice) and Three.js viewers to Langflow, NVIDIA NIM, and offline LLM benchmarking.
               </p>
               <h5>Skillset &amp; tools</h5>
               <div className="what-content-flex">
@@ -144,7 +140,7 @@ const WhatIDo = () => {
                 <div className="what-tags">nnU-Net</div>
                 <div className="what-tags">TotalSegmentator</div>
                 <div className="what-tags">Three.js</div>
-                <div className="what-tags">Git &amp; API Design</div>
+                <div className="what-tags">Git</div>
               </div>
               <div className="what-arrow"></div>
             </div>
